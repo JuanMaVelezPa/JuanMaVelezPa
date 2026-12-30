@@ -13,8 +13,8 @@ Java 21+ · Spring Boot 3 · Spring WebFlux · Hibernate/JPA · Kafka · Oracle 
 
 - [**branch-hub**](https://github.com/JuanMaVelezPa/branch-hub): full-stack app to manage company branches, with Spring Boot 4 (Java 25) and Angular 22. Clean Architecture, JWT security, Kafka with transactional outbox, and monitoring with Prometheus and Grafana. CI with GitHub Actions runs unit, integration, and end-to-end tests on every pull request. [Live demo](https://code-branchhub.jotaeme.dev).
 - [**event-bank**](https://github.com/JuanMaVelezPa/event-bank): two event-driven banking microservices with Spring Boot 4 (Java 25), Kafka, and PostgreSQL. Transactional outbox, dead-letter topic, and tests with Testcontainers. CI with GitHub Actions builds, tests, and starts the full stack.
+- [**arcade-vault**](https://github.com/JuanMaVelezPa/arcade-vault): online retro arcade with five games and leaderboards, built spec-first with Next.js and Supabase. Sign-in with email, Google, and GitHub, and row level security in PostgreSQL. CI with GitHub Actions runs unit and end-to-end tests on every pull request. [Live demo](https://arcade-vault.jotaeme.dev).
 - [**jotaeme-dev**](https://github.com/JuanMaVelezPa/jotaeme-dev): my personal site in English and Spanish, built with Astro and deployed on Cloudflare Pages. [Visit it](https://jotaeme.dev).
-- [**05-arcade-vault**](https://github.com/JuanMaVelezPa/05-arcade-vault): retro arcade site built spec-first with Next.js and Supabase. [Live on Vercel](https://arcade-vault-lyart-three.vercel.app/).
 
 ## How I work
 
